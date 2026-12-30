@@ -1,2 +1,2 @@
 # PProMSE
-Paired Prototype Retrieval and Modality-State Experts for Incomplete Multimodal Remote Sensing Semantic Segmentation.
+The source code and pretrained models will be publicly released upon acceptance of the paper.
